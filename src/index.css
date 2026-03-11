@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1B1725;
+    color: white;
+}
+.active {
+    color: crimson;
+    transition: all;
+    transition-duration: 300ms;
+        &:hover {
+        color: royalblue;
+        }
+}
+@media only screen and (max-width:500px) {
+    .heros-div {
+        display: block;
+    }
+}
